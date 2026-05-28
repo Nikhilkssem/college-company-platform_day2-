@@ -1,2 +1,11 @@
-# college-company-platform_day2-
-Implemented initial backend setup, project structure, authentication flow, and role-based modules for students, colleges, and companies.
+## Day 2 Progress
+
+- Created Django project structure
+- Added authentication modules
+- Designed role-based architecture
+- Created apps for:
+  - Students
+  - Colleges
+  - Companies
+- Configured database setup
+- Initialized GitHub repository
